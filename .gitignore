@@ -1,0 +1,8 @@
+# Ignore the Final Project as it has a repo of its own.
+10.FinalProject/
+
+# Ignore Python cache files
+__pycache__/
+
+# Ignore environment variable files
+myenv/
